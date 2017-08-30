@@ -7,7 +7,6 @@
 
 **3.10 Exercises**   
 1. Generate a controller called Foo with actions bar and baz.
-By applying the techniques described in Box 3.1, destroy the Foo controller and its associated actions.   
 **Answer:   
 $ rails g controller Foo bar baz  
 Running via Spring preloader in process 16622  
@@ -28,6 +27,28 @@ Running via Spring preloader in process 16622
       create      app/assets/javascripts/foo.coffee  
       invoke    scss  
       create      app/assets/stylesheets/foo.scss**     
-
+2. By applying the techniques described in Box 3.1, destroy the Foo controller and its associated actions.  
+**Answer:   
+$ rails destroy controller Foo bar baz  
+Running via Spring preloader in process 16798  
+      remove  app/controllers/foo_controller.rb  
+       route  get 'foo/baz'  
+       route  get 'foo/bar'  
+      invoke  erb  
+      remove    app/views/foo  
+      remove    app/views/foo/bar.html.erb  
+      remove    app/views/foo/baz.html.erb  
+      invoke  test_unit  
+      remove    test/controllers/foo_controller_test.rb  
+      invoke  helper  
+      remove    app/helpers/foo_helper.rb  
+      invoke    test_unit  
+      invoke  assets  
+      invoke    coffee  
+      remove      app/assets/javascripts/foo.coffee  
+      invoke    scss  
+      remove      app/assets/stylesheets/foo.scss**  
+  
+ 
 
 
